@@ -1,0 +1,14 @@
+# Treat all jar files as binary to avoid Git line-ending corruptions (very important for gradle-wrapper.jar)
+*.jar binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+
+# Preserve LF line endings for unix executable scripts
+gradlew text eol=lf
+*.sh text eol=lf
+
+# Global defaults for all text files (automatic line ending normalization)
+* text=auto

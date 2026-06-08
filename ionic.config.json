@@ -1,0 +1,7 @@
+{
+  "name": "CF Smart IP Scanner",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react"
+}

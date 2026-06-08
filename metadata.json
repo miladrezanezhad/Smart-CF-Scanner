@@ -1,0 +1,6 @@
+{
+  "name": "اسکنر هوشمند کلودفلر | CF Smart IP Scanner",
+  "description": "سامانه هوشمند پایش و اسکن آی‌پی‌های تمیز کلودفلر و تزریق کانفیگ‌های همگام‌سازی‌شده VLESS ، VMess و Trojan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

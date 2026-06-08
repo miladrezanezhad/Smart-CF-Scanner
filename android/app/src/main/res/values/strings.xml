@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CF Smart IP Scanner</string>
+    <string name="title_activity_main">CF Smart IP Scanner</string>
+    <string name="package_name">com.miladvf.cfsmartscanner</string>
+    <string name="custom_url_scheme">com.miladvf.cfsmartscanner</string>
+</resources>

@@ -1,0 +1,25 @@
+{
+  "name": "اسکنر هوشمند کلودفلر",
+  "short_name": "هوشمند CF",
+  "description": "سامانه هوشمند پایش و اسکن آی‌پی‌های تمیز کلودفلر و تزریق کانفیگ‌های همگام‌سازی‌شده",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
